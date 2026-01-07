@@ -1,0 +1,7 @@
+/puppy-business-landing
+├── index.html
+├── style.css
+└── images/
+    ├── hero.jpg
+    ├── puppy1.jpg
+    └── puppy2.jpg
